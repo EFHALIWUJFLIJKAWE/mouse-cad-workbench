@@ -1,0 +1,132 @@
+# 鼠标模型转换清单
+
+2026-11-29 完成 121 个 3MF 的输出与读回复核。表内条目按转换后的文件名列出，同款的格式版、带支撑版和改装版各占一项。
+
+来源为 WEST LAB 西城工作室的鼠标模具公益项目。原始下载入口和项目说明见 [WEST LAB 项目页](http://mousestore.org/archives/shu-biao-mo-ju-gong-yi-xiang-mu-bang-nin-zhao-dao-gua-he-nin-de-shu-biao)。感谢西城工作室和提供原始资料的贡献者。
+
+## 罗技（71）
+
+- 罗技 ERGO M575.3mf
+- 罗技 G MX518.3mf
+- 罗技 G MX518（STL 版）.3mf
+- 罗技 G PRO HERO.3mf
+- 罗技 G PRO WIRELESS.3mf
+- 罗技 G PRO X SUPERLIGHT 2.3mf
+- 罗技 G PRO X SUPERLIGHT 2c.3mf
+- 罗技 G PRO X SUPERLIGHT.3mf
+- 罗技 G PRO X SUPERLIGHT（STL 版）.3mf
+- 罗技 G PRO X2 SUPERSTRIKE.3mf
+- 罗技 G102 LIGHTSYNC.3mf
+- 罗技 G102 Prodigy.3mf
+- 罗技 G300s.3mf
+- 罗技 G303 Shroud 版.3mf
+- 罗技 G303 Shroud 版（STL 版）.3mf
+- 罗技 G304 LIGHTSPEED.3mf
+- 罗技 G304 LIGHTSPEED（STL 版）.3mf
+- 罗技 G309 LIGHTSPEED.3mf
+- 罗技 G402 Hyperion Fury.3mf
+- 罗技 G403 HERO.3mf
+- 罗技 G403 Prodigy 无线版.3mf
+- 罗技 G5.3mf
+- 罗技 G502 HERO.3mf
+- 罗技 G502 LIGHTSPEED.3mf
+- 罗技 G502 Proteus Spectrum.3mf
+- 罗技 G502 X PLUS.3mf
+- 罗技 G502 X PLUS（带支撑）.3mf
+- 罗技 G502 X.3mf
+- 罗技 G502（带支撑）.3mf
+- 罗技 G600.3mf
+- 罗技 G600（STL 版）.3mf
+- 罗技 G602.3mf
+- 罗技 G603 LIGHTSPEED.3mf
+- 罗技 G604 LIGHTSPEED.3mf
+- 罗技 G703 LIGHTSPEED HERO.3mf
+- 罗技 G703（RS703 改装外壳）.3mf
+- 罗技 G703（STL 版）.3mf
+- 罗技 G705 LIGHTSPEED.3mf
+- 罗技 G900 Chaos Spectrum.3mf
+- 罗技 G903 LIGHTSPEED HERO.3mf
+- 罗技 G903 LIGHTSPEED（早期版）.3mf
+- 罗技 G903（STL 版）.3mf
+- 罗技 Lift.3mf
+- 罗技 M100.3mf
+- 罗技 M240 Silent.3mf
+- 罗技 M317.3mf
+- 罗技 M340.3mf
+- 罗技 M510.3mf
+- 罗技 M525.3mf
+- 罗技 M535.3mf
+- 罗技 M570.3mf
+- 罗技 M705 Marathon.3mf
+- 罗技 M720 Triathlon.3mf
+- 罗技 MX Anywhere 2S.3mf
+- 罗技 MX Anywhere 3.3mf
+- 罗技 MX Anywhere 3（STL 版）.3mf
+- 罗技 MX Anywhere 3S.3mf
+- 罗技 MX ERGO.3mf
+- 罗技 MX ERGO（带支撑）.3mf
+- 罗技 MX Master 2S.3mf
+- 罗技 MX Master 3.3mf
+- 罗技 MX Master 3（STL 版）.3mf
+- 罗技 MX Master 3S.3mf
+- 罗技 MX Master、MX Master 2S（共用 STL）.3mf
+- 罗技 MX Master.3mf
+- 罗技 MX Vertical.3mf
+- 罗技 MX Vertical（STL 版）.3mf
+- 罗技 Pebble M350.3mf
+- 罗技 Pebble Mouse 2 M350s.3mf
+- 罗技 Precision Pro.3mf
+- 罗技 Signature M650.3mf
+
+## 雷蛇（50）
+
+- 雷蛇 八岐大蛇 V2.3mf
+- 雷蛇 八岐大蛇 V2（STL 版）.3mf
+- 雷蛇 巴塞利斯蛇 V2.3mf
+- 雷蛇 巴塞利斯蛇 V3 专业版.3mf
+- 雷蛇 巴塞利斯蛇 V3 X 极速版.3mf
+- 雷蛇 巴塞利斯蛇 V3、V3 专业版（共用 STL）.3mf
+- 雷蛇 巴塞利斯蛇 V3.3mf
+- 雷蛇 巴塞利斯蛇 X 极速版.3mf
+- 雷蛇 巴塞利斯蛇 X 极速版（STL 版）.3mf
+- 雷蛇 巴塞利斯蛇.3mf
+- 雷蛇 巴塞利斯蛇标准版.3mf
+- 雷蛇 巴塞利斯蛇终极版.3mf
+- 雷蛇 刺鳞树蝰.3mf
+- 雷蛇 毒蝰 8KHz.3mf
+- 雷蛇 毒蝰 V2 专业版.3mf
+- 雷蛇 毒蝰 V3 极速版.3mf
+- 雷蛇 毒蝰 V3 专业版.3mf
+- 雷蛇 毒蝰.3mf
+- 雷蛇 毒蝰迷你 Signature Edition.3mf
+- 雷蛇 毒蝰迷你版.3mf
+- 雷蛇 毒蝰迷你版（STL 版）.3mf
+- 雷蛇 毒蝰终极版.3mf
+- 雷蛇 毒蝰终极版（STL 版）.3mf
+- 雷蛇 幻目灵蛇.3mf
+- 雷蛇 炼狱蝰蛇 V2 迷你版.3mf
+- 雷蛇 炼狱蝰蛇 V2 迷你版（STL 版）.3mf
+- 雷蛇 炼狱蝰蛇 V2 专业版.3mf
+- 雷蛇 炼狱蝰蛇 V2 X 极速版.3mf
+- 雷蛇 炼狱蝰蛇 V2 X 极速版（STL 版）.3mf
+- 雷蛇 炼狱蝰蛇 V2.3mf
+- 雷蛇 炼狱蝰蛇 V2（STL 版）.3mf
+- 雷蛇 炼狱蝰蛇 V3 极速版.3mf
+- 雷蛇 炼狱蝰蛇 V3 专业版.3mf
+- 雷蛇 炼狱蝰蛇 V3 专业版（STL 版）.3mf
+- 雷蛇 炼狱蝰蛇 V3.3mf
+- 雷蛇 炼狱蝰蛇 V3（DAV3 CAD）.3mf
+- 雷蛇 炼狱蝰蛇 V4 专业版.3mf
+- 雷蛇 炼狱蝰蛇标准版.3mf
+- 雷蛇 炼狱蝰蛇精英版.3mf
+- 雷蛇 曼巴眼镜蛇精英版.3mf
+- 雷蛇 曼巴眼镜蛇无线版.3mf
+- 雷蛇 那伽梵蛇 V2 极速版.3mf
+- 雷蛇 那伽梵蛇 V2 专业版.3mf
+- 雷蛇 那伽梵蛇 X.3mf
+- 雷蛇 那伽梵蛇进化版.3mf
+- 雷蛇 那伽梵蛇专业版.3mf
+- 雷蛇 眼镜蛇.3mf
+- 雷蛇 眼镜蛇专业版.3mf
+- 雷蛇 Pro Click Mini.3mf
+- 雷蛇 Pro Click.3mf
